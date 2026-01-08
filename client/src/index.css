@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Lato', sans-serif;
+  color: #1B1B1B;
+  background: #F9FAFB;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: linear-gradient(135deg, #FF6B35 0%, #4CAF50 100%);
+  }
+  
+  .gradient-text {
+    background: linear-gradient(135deg, #FF6B35 0%, #4CAF50 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .shadow-soft {
+    box-shadow: 0 4px 20px rgba(255, 107, 53, 0.1);
+  }
+  
+  .shadow-glow {
+    box-shadow: 0 0 30px rgba(255, 107, 53, 0.3);
+  }
+  
+  /* Hero section image for desktop */
+  @media (min-width: 1024px) {
+    .hero-bg-desktop {
+      background-size: cover !important;
+      background-position: center center !important;
+      background-repeat: no-repeat !important;
+    }
+  }
+}
+
